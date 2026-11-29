@@ -1,25 +1,254 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Mindful Heart brings meaningful quotes, gentle wellness reminders and a private clipboard library to your Mac.">
-  <title>Mindful Heart · Write them on your heart</title>
-  <link rel="icon" href="heart.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="site.js" defer></script>
-<script type="module" src="download-counter.mjs"></script></head>
-<body>
+  <title>Mindful Heart · Keep meaningful words in your Mac menu bar</title>
+  <meta name="description" content="Mindful Heart is a free menu bar app for Mac (beta). It shows a quote you choose every 15 minutes or longer, reminds you to take breaks, and keeps reusable snippets one shortcut away.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16141c" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://theoudatadynamics.github.io/mindful-heart/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mindful Heart">
+  <meta property="og:title" content="Mindful Heart · Keep the words that matter in view while you work">
+  <meta property="og:description" content="A free menu bar app for Mac, in beta. Quotes you choose, gentle break reminders and a private snippet library. macOS 13.5 or later.">
+  <meta property="og:url" content="https://theoudatadynamics.github.io/mindful-heart/">
+  <meta property="og:image" content="https://theoudatadynamics.github.io/mindful-heart/assets/social-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mindful Heart Quotes window on a Mac, with the headline Keep the words that matter in view while you work.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="heart.svg" type="image/svg+xml">
+  <link rel="preload" as="image" type="image/avif" imagesrcset="assets/quotes-light-960.avif 960w, assets/quotes-light-1600.avif 1600w" imagesizes="(max-width: 860px) 92vw, 620px" media="(prefers-color-scheme: light)">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+  <script type="module" src="download-counter.mjs"></script>
+</head>
+<body class="home">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="nav wrap"><a href="index.html" class="brand"><span class="heart" aria-hidden="true">♡</span> Mindful Heart</a><nav aria-label="Main"><a href="#inside">Inside the app</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><button class="theme" aria-label="Switch color theme" title="Switch light and dark appearance">◐</button></nav></header>
+  <header class="nav wrap">
+    <a href="index.html" class="brand" aria-label="Mindful Heart home"><img src="heart.svg" alt="" width="30" height="30"> Mindful Heart</a>
+    <nav aria-label="Main">
+      <a href="#inside">How it works</a>
+      <a href="#privacy">Privacy</a>
+      <a href="beta.html">Beta guide</a>
+      <a href="support.html">Support</a>
+      <button class="theme" type="button" aria-label="Switch between light and dark appearance" title="Switch appearance"><span aria-hidden="true">◐</span></button>
+    </nav>
+  </header>
+
   <main id="main">
-    <section class="hero wrap">
-      <div class="hero-copy"><p class="eyebrow"><span class="dot"></span> A quieter companion for your Mac</p><h1>Write them<br>on your <em>heart.</em></h1><p class="lede">Words that stay with you. A gentle reminder to pause. Your useful snippets, right where you need them.</p><div class="hero-actions"><a class="primary" href="beta.html">Download &amp; install <span aria-hidden="true">↗</span></a><a class="text-link" href="reader/">Read on iPhone / iPad <span aria-hidden="true">↗</span></a><a class="text-link" href="support.html">Support the project ↗</a></div><p class="caption">Version 1.90 · Apple Silicon &amp; Intel · macOS 13.5+</p><div class="download-total" data-download-total role="status"><p><strong data-download-value>—</strong> total recorded downloads <small data-download-status>Checking the latest count…</small></p><p class="download-channel-counts">Website <span data-download-channel="Website">—</span> · GitHub &amp; legacy updates <span data-download-channel="GitHub">—</span> · In-app updates <span data-download-channel="In-app updates">—</span></p><p class="download-count-note">Counted by download link, including repeats and tests. Earlier direct website downloads are unavailable. <a href="beta.html#download-count">How this is counted</a></p></div><p class="beta-note">Early beta for fresh installations. Existing-library migration is still being tested. This build is not notarized by Apple. <a href="beta.html">Read the installation notes</a> before downloading.</p></div>
-      <div class="preview" aria-label="Interactive preview with sample content"><div class="sample-menubar"><span>⌘</span><span>Finder</span><span class="sample-quote">The art of being wise is the art of knowing what to overlook.</span><span>15m</span></div><div class="preview-window"><div class="window-top"><span class="traffic" aria-hidden="true">● ● ●</span><span>Mindful Heart</span><span class="heart small" aria-hidden="true">♡</span></div><div class="demo-tabs" role="tablist" aria-label="Preview app features"><button role="tab" aria-selected="true" aria-controls="demo-panel" id="tab-quotes" data-tab="quotes">Quotes</button><button role="tab" aria-selected="false" aria-controls="demo-panel" id="tab-wellness" data-tab="wellness" tabindex="-1">Wellness</button><button role="tab" aria-selected="false" aria-controls="demo-panel" id="tab-clipboard" data-tab="clipboard" tabindex="-1">Clipboard</button></div><div id="demo-panel" role="tabpanel" aria-labelledby="tab-quotes" tabindex="0"></div></div><p class="preview-caption">Interactive preview · Sample content</p></div>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Write them on your heart · A menu bar app for Mac</p>
+        <h1 id="hero-title">Keep the words that matter in view while you work.</h1>
+        <p class="lede">Mindful Heart puts a quote in your Mac’s menu bar and changes it on your schedule, every 15 minutes or longer. It can also remind you to take a break and keep the snippets you reuse one shortcut away.</p>
+        <div class="hero-actions">
+          <a class="primary" href="https://github.com/theoudatadynamics/mindful-heart/releases/download/v1.90-beta.72/Mindful-Heart-1.90-universal-website.zip" download>Download the free beta <span class="badge">Mac</span></a>
+          <a class="secondary" href="#inside">See it in use</a>
+        </div>
+        <ul class="facts" aria-label="Download details">
+          <li>Version 1.90 beta · 6.7 MB zip</li>
+          <li>macOS 13.5 or later</li>
+          <li>Apple Silicon (Intel included, not yet tested)</li>
+        </ul>
+        <p class="install-note"><strong>Not notarized by Apple yet.</strong> macOS will ask you to approve it once in System Settings. <a href="#install">See the three steps</a> before you download.</p>
+      </div>
+
+      <figure class="hero-visual">
+        <div class="menubar-demo" aria-hidden="true">
+          <img src="assets/menubar-408.png" width="204" height="22" alt="">
+        </div>
+        <picture class="themed">
+          <source type="image/avif" media="(prefers-color-scheme: dark)" srcset="assets/quotes-dark-960.avif 960w, assets/quotes-dark-1600.avif 1600w" sizes="(max-width: 860px) 92vw, 620px" width="1600" height="1480">
+          <source type="image/webp" media="(prefers-color-scheme: dark)" srcset="assets/quotes-dark-960.webp 960w, assets/quotes-dark-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 620px" width="1600" height="1480">
+          <source type="image/avif" srcset="assets/quotes-light-960.avif 960w, assets/quotes-light-1600.avif 1600w" sizes="(max-width: 860px) 92vw, 620px" width="1600" height="1480">
+          <source type="image/webp" srcset="assets/quotes-light-960.webp 960w, assets/quotes-light-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 620px" width="1600" height="1480">
+          <img class="window-shot" src="assets/quotes-light-960.png" width="960" height="888" fetchpriority="high" alt="The Mindful Heart Quotes window showing quote cards from the built-in library, with a search field and category filters.">
+        </picture>
+        <figcaption>Above: the quote and countdown in the menu bar. Below: the Quotes library. Real screenshots of version 1.90 with sample content.</figcaption>
+      </figure>
     </section>
-    <section class="principles wrap" aria-label="Our approach"><p><span>01</span> On your Mac</p><p><span>02</span> At your pace</p><p><span>03</span> With your permission</p></section>
-    <section id="inside" class="inside wrap"><div class="section-head"><p class="eyebrow">Small moments. Useful things.</p><h2>A little space for<br>what matters.</h2></div><div class="feature-list"><article><span class="feature-icon" aria-hidden="true">“</span><div><h3>Keep a thought close.</h3><p>Read quotes in your menu bar or an optional overlay. Browse by category, save your favorites, and choose a rhythm of 15 minutes or longer.</p></div></article><article><span class="feature-icon" aria-hidden="true">⌁</span><div><h3>Pause without losing your place.</h3><p>Set a time or interval for a break, a drink of water or a mindful breath. Wellness nudges have their own schedules, separate from quote rotation.</p></div></article><article><span class="feature-icon" aria-hidden="true">⌘</span><div><h3>Find the words you saved.</h3><p>Keep text, images and file references in a local clipboard library. Rename, edit, categorize and pin useful items. Open the picker with Control + Option + V.</p></div></article></div></section>
-    <section class="privacy-band"><div class="wrap privacy-inner"><div><p class="eyebrow">Privacy comes first</p><h2>Your clipboard<br>is your business.</h2></div><div><p>Clipboard history starts off. You choose whether to enable it. The library stays on your Mac.</p><p>Optional usage totals also start off. The current beta has no automatic analytics sender. A usage report contains feature counts and the app version, never your clipboard contents or quote text.</p><a class="text-link" href="privacy.html">See exactly what is collected <span aria-hidden="true">↗</span></a></div></div></section>
-    <section class="support-strip wrap"><div><p class="eyebrow">A small project, growing with you</p><h2>Help shape what comes next.</h2><p>The early beta is free. Useful feedback and a thoughtful recommendation already make a difference.</p></div><a class="primary" href="support.html">Ways to support ↗</a></section>
-    <section class="faq wrap"><div class="section-head"><p class="eyebrow">Before you begin</p><h2>A few things to know.</h2></div><div><details><summary>Which Macs can run this beta?</summary><p>This universal package includes Apple Silicon and Intel builds. Intel runtime testing is still pending. It targets macOS 13.5 and later, but compatibility with every supported macOS release has not yet been verified. Tell us your macOS version if something does not work.</p></details><details><summary>Are Bible verses available offline?</summary><p>The library has 20 topics with 20 references each. Telugu and Hindi IRV texts are bundled with their attribution notices. English ESV and NASB 2020 currently offer references and publisher reading links; their full texts are not bundled.</p></details><details><summary>How do I share feedback?</summary><p>In the app, choose <strong>Help → Send Feedback</strong>. Write your feedback, choose <strong>Review and send</strong>, then select <strong>Send feedback</strong>. Keep the receipt if you need support. <a href="privacy.html#feedback">Read the feedback privacy details.</a></p></details><details><summary>What if macOS blocks the app?</summary><p>This beta is not notarized by Apple. If you trust the download and choose to proceed, click Done, open System Settings → Privacy &amp; Security, select Open Anyway beside Mindful Heart, authenticate if asked, then confirm Open. <a href="beta.html#macos-approval">Follow the first-launch steps.</a> Do not disable system security. Stop if macOS reports malware or a damaged app.</p></details><details><summary>How do updates work?</summary><p>Sparkle update support is included. Automatic checks and installation start off. Use Check for Updates in the app menu; earlier sandboxed betas can update to 1.90 through this channel. People upgrading an older installation should wait for the migration instructions. <a href="beta.html">Read the beta guide.</a></p></details></div></section>
-    <section class="closing wrap"><span class="heart" aria-hidden="true">♡</span><h2>A thoughtful moment.<br>Whenever you need one.</h2><a class="primary" href="beta.html">Download &amp; install ↗</a><a class="caption" href="beta.html">Installation and feedback guide</a></section>
-  </main><footer class="wrap"><span>Mindful Heart <span class="muted">by Theoú Data Dynamics</span></span><div><a href="support.html">Support &amp; plans</a><a href="privacy.html">Privacy</a><a href="beta.html">Beta guide</a></div><span class="muted">theoudatadynamics.com</span></footer>
-</body></html>
+
+    <section class="day wrap" aria-labelledby="day-title">
+      <h2 id="day-title" class="section-title">Three small moments in an ordinary workday.</h2>
+      <ol class="moments">
+        <li><span class="when">9:15</span><h3>A thought at the edge of your screen</h3><p>A short quote sits beside the clock. Glance at it between tasks; it changes when the countdown ends, not every time you look.</p></li>
+        <li><span class="when">14:40</span><h3>A nudge to stand up</h3><p>“Take a break” appears on the schedule you set. Mark it done or snooze it for ten minutes.</p></li>
+        <li><span class="when">Any time</span><h3>The sentence you type every week</h3><p>Press Control-Option-V, pick a saved snippet, and paste it where you were working.</p></li>
+      </ol>
+    </section>
+
+    <section id="inside" class="tour wrap" aria-labelledby="tour-title">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2 id="tour-title" class="section-title">One quiet app for meaningful words and useful ones.</h2>
+      </div>
+
+      <article class="feature reveal">
+        <div class="feature-copy">
+          <h3>Quotes on your schedule, in the menu bar.</h3>
+          <p>Choose how often the quote changes, from every 15 minutes to every few hours. Every available quote appears once before any repeats, and categories take turns.</p>
+          <ul>
+            <li>59 built-in quotes and word definitions across eight themes, such as Stoicism, Time Management and Habits &amp; Action.</li>
+            <li>Add your own, or import a text, CSV or JSON file.</li>
+            <li>Practise a favourite with recall, missing-word, phrase-order and typing exercises.</li>
+            <li>Optional: hear quotes read aloud, or show them as a brief overlay. Both start off.</li>
+          </ul>
+        </div>
+        <figure class="panel-shot">
+          <picture>
+            <source type="image/avif" srcset="assets/panel-quote-402.avif 402w, assets/panel-quote-804.avif 804w" sizes="(max-width: 860px) 80vw, 360px">
+            <source type="image/webp" srcset="assets/panel-quote-402.webp 402w, assets/panel-quote-804.webp 804w" sizes="(max-width: 860px) 80vw, 360px">
+            <img src="assets/panel-quote-402.png" width="402" height="510" loading="lazy" decoding="async" alt="The menu bar panel's Quote tab showing a dictionary entry for petrichor, with Next quote, copy, share and listen buttons.">
+          </picture>
+          <figcaption>The panel that opens from the menu bar. Rendered by the app with sample content.</figcaption>
+        </figure>
+      </article>
+
+      <article class="feature reverse reveal">
+        <div class="feature-copy">
+          <h3>Breaks that keep their own time.</h3>
+          <p>Wellness nudges run separately from quotes, so changing one never moves the other.</p>
+          <ul>
+            <li>Starter nudges for a break, water, breathing and posture, or write your own.</li>
+            <li>Repeat every few minutes, at set times of day, or once after a delay.</li>
+            <li>Mark one done or snooze it for ten minutes. Track simple daily check-ins.</li>
+          </ul>
+        </div>
+        <figure class="panel-shot">
+          <picture>
+            <source type="image/avif" srcset="assets/panel-wellness-402.avif 402w, assets/panel-wellness-804.avif 804w" sizes="(max-width: 860px) 80vw, 360px">
+            <source type="image/webp" srcset="assets/panel-wellness-402.webp 402w, assets/panel-wellness-804.webp 804w" sizes="(max-width: 860px) 80vw, 360px">
+            <img src="assets/panel-wellness-402.png" width="402" height="510" loading="lazy" decoding="async" alt="The Wellness tab listing three due nudges, Take a break, Drink water and Breathe, each with Done and Snooze 10 min buttons.">
+          </picture>
+          <figcaption>Due nudges in the menu bar panel. Rendered by the app with sample content.</figcaption>
+        </figure>
+      </article>
+
+      <article class="feature reveal">
+        <div class="feature-copy">
+          <h3>Snippets you reuse, one shortcut away.</h3>
+          <p>Save the messages, checklists and prompts you type again and again. Name them, sort them into categories and pin the ones you use most.</p>
+          <ul>
+            <li>Control-Option-V opens the picker. Control-Option-1 to 9 copies a pinned snippet.</li>
+            <li>Automatic clipboard history is off until you choose to turn it on.</li>
+            <li>Everything stays in a library on your Mac. Nothing is uploaded.</li>
+          </ul>
+        </div>
+        <figure class="window-figure">
+          <picture class="themed">
+            <source type="image/avif" media="(prefers-color-scheme: dark)" srcset="assets/clipboard-dark-720.avif 720w, assets/clipboard-dark-1200.avif 1200w" sizes="(max-width: 860px) 92vw, 560px">
+            <source type="image/webp" media="(prefers-color-scheme: dark)" srcset="assets/clipboard-dark-720.webp 720w, assets/clipboard-dark-1200.webp 1200w" sizes="(max-width: 860px) 92vw, 560px">
+            <source type="image/avif" srcset="assets/clipboard-light-720.avif 720w, assets/clipboard-light-1200.avif 1200w" sizes="(max-width: 860px) 92vw, 560px">
+            <source type="image/webp" srcset="assets/clipboard-light-720.webp 720w, assets/clipboard-light-1200.webp 1200w" sizes="(max-width: 860px) 92vw, 560px">
+            <img class="window-shot" src="assets/clipboard-light-720.png" width="720" height="666" loading="lazy" decoding="async" alt="The Clipboard library window with five saved snippets such as Weekly review questions and Meeting follow-up, a History off badge and an On this Mac label.">
+          </picture>
+          <figcaption>The Clipboard library with history off. Real screenshot with sample snippets.</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <section class="faith reveal" aria-labelledby="faith-title">
+      <div class="wrap faith-inner">
+        <div>
+          <p class="eyebrow">Optional · For Bible readers</p>
+          <h2 id="faith-title" class="section-title">Scripture topics, if you want them.</h2>
+        </div>
+        <div>
+          <p>The Bible library groups 400 verses into 20 topics. Choose which topics join your rotation, or leave them out entirely.</p>
+          <ul>
+            <li><strong>Telugu and Hindi:</strong> full verse texts from the Indian Revised Version are included and work offline.</li>
+            <li><strong>English:</strong> the app lists the ESV and NASB 2020 references and links to the publisher to read them. Verse text is not included yet, so English verses do not appear in the menu bar.</li>
+          </ul>
+          <p class="small-print">The name comes from Proverbs 3:3, “write them on the tablet of your heart”. Everything else in the app works the same whether or not you use the Bible library.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="privacy wrap reveal" aria-labelledby="privacy-title">
+      <div class="section-head">
+        <p class="eyebrow">Privacy and control</p>
+        <h2 id="privacy-title" class="section-title">Your words stay on your Mac.</h2>
+      </div>
+      <div class="privacy-grid">
+        <ul class="checks">
+          <li><h3>No account, no tracking</h3><p>There is no sign-in, no advertising and no automatic analytics. Optional usage counts start off and are never sent automatically.</p></li>
+          <li><h3>Clipboard history is your decision</h3><p>History starts off. If you turn it on, it keeps up to 100 recent items. It skips copies that apps mark as private, but not every app does, so pause it before copying anything sensitive.</p></li>
+          <li><h3>Internet only when you ask</h3><p>The app goes online to check for updates (automatic checks start off) or to send feedback you have reviewed. Bible links open in your browser.</p></li>
+          <li><h3>Permissions only when needed</h3><p>macOS asks for Reminders access only if you connect Apple Reminders, and for Accessibility only if you let the quote fit around other menu bar icons. Neither is required.</p></li>
+        </ul>
+        <figure class="consent-shot">
+          <picture class="themed">
+            <source type="image/avif" media="(prefers-color-scheme: dark)" srcset="assets/consent-dark-530.avif 530w, assets/consent-dark-1060.avif 1060w" sizes="(max-width: 860px) 92vw, 460px">
+            <source type="image/webp" media="(prefers-color-scheme: dark)" srcset="assets/consent-dark-530.webp 530w, assets/consent-dark-1060.webp 1060w" sizes="(max-width: 860px) 92vw, 460px">
+            <source type="image/avif" srcset="assets/consent-light-530.avif 530w, assets/consent-light-1060.avif 1060w" sizes="(max-width: 860px) 92vw, 460px">
+            <source type="image/webp" srcset="assets/consent-light-530.webp 530w, assets/consent-light-1060.webp 1060w" sizes="(max-width: 860px) 92vw, 460px">
+            <img src="assets/consent-light-530.png" width="530" height="477" loading="lazy" decoding="async" alt="The setup screen titled Your clipboard, your choice, offering Enable clipboard history or Saved snippets only.">
+          </picture>
+          <figcaption>The choice you make during setup. Rendered by the app.</figcaption>
+        </figure>
+      </div>
+      <p><a class="text-link" href="privacy.html">Read exactly what is stored and sent <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    <section id="install" class="install wrap reveal" aria-labelledby="install-title">
+      <div class="section-head">
+        <p class="eyebrow">Installation and updates</p>
+        <h2 id="install-title" class="section-title">Three steps, once.</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Download and unzip</h3><p>Move <em>Mindful Heart</em> to your Applications folder and open it.</p></li>
+        <li><h3>Approve it in System Settings</h3><p>Because the beta is not notarized, macOS stops the first launch. Click Done, open System Settings → Privacy &amp; Security and choose <em>Open Anyway</em>. Stop if macOS says the app is damaged or contains malware.</p></li>
+        <li><h3>Choose your setup</h3><p>A short welcome guide asks how often quotes should change and whether to turn on clipboard history.</p></li>
+      </ol>
+      <p class="updates">After that, use <strong>Check for Updates</strong> in the app menu. Updates are signed and verified before they install. <a href="beta.html">Full beta guide</a></p>
+
+      <div class="beta-box">
+        <h3>What “beta” means here</h3>
+        <ul>
+          <li>Tested on Apple Silicon with the latest macOS. Intel Macs and older macOS versions have not been tested yet.</li>
+          <li>Quit does not work while the welcome guide is open. Finish the guide first.</li>
+          <li>macOS may ask for Reminders access again after an update.</li>
+          <li>People upgrading from the old 1.52 release should wait for migration instructions.</li>
+        </ul>
+        <div class="download-total" data-download-total role="status">
+          <p><strong data-download-value>—</strong> file downloads so far <small data-download-status>Checking the latest count…</small></p>
+          <p class="download-channel-counts">Website <span data-download-channel="Website">—</span> · In-app updates <span data-download-channel="In-app updates">—</span> · GitHub and older releases <span data-download-channel="GitHub">—</span></p>
+          <p class="download-count-note">Counts downloaded files, not people. Updates, repeat downloads and our own tests are included. <a href="beta.html#download-count">How this is counted</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq wrap reveal" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="section-title">Questions people ask first.</h2>
+      <div class="faq-list">
+        <details><summary>Is it free?</summary><p>Yes. The beta is free, with no account and no payment details. Paid plans have not been decided. <a href="support.html">See plans and support</a>.</p></details>
+        <details><summary>Will it distract me?</summary><p>It shows one short quote in the menu bar and changes it on your interval, 15 minutes at the shortest. Overlays, sounds and speech all start off. You can pause rotation or set quiet hours in Schedule.</p></details>
+        <details><summary>Does it read my clipboard?</summary><p>Only if you turn on clipboard history, and only for copies made after that. Otherwise it stores just the snippets you save yourself.</p></details>
+        <details><summary>Can I use my own quotes?</summary><p>Yes. Type them in or import a plain text, CSV or JSON file. You can also hide built-in categories you do not want.</p></details>
+        <details><summary>Is there an iPhone app?</summary><p>Not yet. There is a free <a href="reader/">web reader</a> with 21 classic excerpts. Where your browser supports it, the reader also works offline. It does not sync with the Mac app.</p></details>
+        <details><summary>How do I remove it?</summary><p>Quit the app and move it to the Trash. Your library stays in the app’s container folder on your Mac until you delete that folder too.</p></details>
+        <details><summary>How do I send feedback?</summary><p>In the app, choose Help → Send Feedback. You review the full report before it is sent and receive a receipt. <a href="privacy.html#feedback">Feedback privacy details</a>.</p></details>
+      </div>
+    </section>
+
+    <section class="closing wrap reveal" aria-labelledby="closing-title">
+      <img src="heart.svg" alt="" width="56" height="56">
+      <h2 id="closing-title" class="section-title">Try it for a week of ordinary workdays.</h2>
+      <p>Free beta for macOS 13.5 or later. Not notarized: approve it once in System Settings.</p>
+      <div class="hero-actions center">
+        <a class="primary" href="https://github.com/theoudatadynamics/mindful-heart/releases/download/v1.90-beta.72/Mindful-Heart-1.90-universal-website.zip" download>Download the free beta <span class="badge">Mac</span></a>
+        <a class="secondary" href="beta.html">Read the beta guide</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>Mindful Heart <span class="muted">by Theoú Data Dynamics</span></span>
+    <div><a href="beta.html">Beta guide</a><a href="privacy.html">Privacy</a><a href="support.html">Support &amp; plans</a><a href="https://github.com/theoudatadynamics/mindful-heart/releases">All releases</a></div>
+  </footer>
+</body>
+</html>
