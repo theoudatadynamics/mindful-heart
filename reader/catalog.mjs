@@ -981,17 +981,6 @@ export const quotes = [
     "sourceURL": "https://www.gutenberg.org/ebooks/2274"
   },
   {
-    "id": "classic-99",
-    "quote": "You are to create, not to compete for what is already created.",
-    "author": "Wallace D. Wattles",
-    "category": "Wealth",
-    "book": "The Science of Getting Rich",
-    "year": 1910,
-    "checkedEdition": "1910 edition",
-    "locator": "CHAPTER V. INCREASING LIFE",
-    "sourceURL": "https://www.gutenberg.org/ebooks/59844"
-  },
-  {
     "id": "classic-100",
     "quote": "Not what he wishes and prays for does a man get, but what he justly earns.",
     "author": "James Allen",
