@@ -1,4 +1,4 @@
-const CACHE = 'mindful-heart-reader-50b79187dca1';
+const CACHE = 'mindful-heart-reader-a62303f03e90';
 const FILES = ['./','./index.html','./reader.css','./reader.mjs','./model.mjs','./catalog.mjs','./icon.svg','./icon-180.png','./icon-192.png','./icon-512.png','./manifest.webmanifest'];
 const allowed = new Set(FILES.map(file=>new URL(file,self.registration.scope).href));
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)));});

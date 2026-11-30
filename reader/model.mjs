@@ -2,7 +2,7 @@ export function quoteForDay(quotes, now = Date.now()) {
   return quotes[Math.floor(now / 86400000) % quotes.length];
 }
 export function quoteFromHash(quotes, hash) {
-  const match = /^#q=(classic-\d{2})$/.exec(hash);
+  const match = /^#q=(classic-\d{2,3})$/.exec(hash);
   return match ? quotes.find(q => q.id === match[1]) : undefined;
 }
 export function savedIDs(quotes, value) {
