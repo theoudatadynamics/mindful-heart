@@ -8,7 +8,7 @@ A Mac companion for meaningful quotes, gentle wellness nudges and a private clip
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.49 adds a new sidebar Existing-library migration from unsandboxed 1.52 is still being tested.
+Version 2.50 fixes twelve bugs
 
 ## Updates and feedback
 
