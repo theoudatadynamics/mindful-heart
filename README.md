@@ -8,7 +8,7 @@ A Mac companion for meaningful quotes, gentle wellness nudges and a private clip
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.54 fixes 13 bugs, including clipboard History loss.
+Version 2.55 fixes a speech crash and more bugs, and makes the app faster.
 
 ## Updates and feedback
 
