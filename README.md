@@ -8,7 +8,7 @@ A Mac companion for meaningful quotes, gentle wellness nudges and a private clip
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.61 beta restores the menu bar quote and improves search, overlays and feedback.
+Version 2.62 beta keeps paused menu bar quotes readable and adds Show Quote Overlay.
 
 ## Updates and feedback
 
