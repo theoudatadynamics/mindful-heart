@@ -8,7 +8,7 @@ A Mac companion for meaningful quotes, gentle wellness nudges and a private clip
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.63 improves multilingual quote overlays and voice playback.
+Version 2.64 shows the reminder overlay above full-screen apps.
 
 ## Updates and feedback
 
