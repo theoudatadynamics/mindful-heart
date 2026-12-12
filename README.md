@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.69 lets you put chosen clipboard text into quote rotation and improves search, settings, practice and spoken quotes.
+Version 2.70 gives Kindle Highlights its own tab, shows how to import passages and brings quote sources, timing and active hours together.
 
 ## Updates and feedback
 
