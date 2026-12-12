@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.68 restores one-click access to Clipboard, Wellness and Reminders in both the sidebar and menu bar panel.
+Version 2.69 lets you put chosen clipboard text into quote rotation and improves search, settings, practice and spoken quotes.
 
 ## Updates and feedback
 
