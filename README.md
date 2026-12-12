@@ -1,16 +1,16 @@
 # Mindful Heart
 
-**Remember what matters, even on your busiest days.**
+**Write them on your heart.**
+
+Remember what matters, even on your busiest days. Reflect on it. Put it into practice.
 
 Mindful Heart brings a verse, a quote or one of your own highlights to the Mac menu bar. Save it, listen to it or practice recalling it over time.
-
-*Write them on your heart.*
 
 ## Try the Mac beta
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.67 puts reading and memorization first, with a shorter welcome, earlier personal highlights and separate invitation access for contributors.
+Version 2.68 restores one-click access to Clipboard, Wellness and Reminders in both the sidebar and menu bar panel.
 
 ## Updates and feedback
 
