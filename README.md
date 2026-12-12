@@ -4,13 +4,13 @@
 
 Remember what matters, even on your busiest days. Reflect on it. Put it into practice.
 
-Mindful Heart brings a verse, a quote or one of your own highlights to the Mac menu bar. Save it, listen to it or practice recalling it over time.
+Mindful Heart brings a verse, a quote or one of your own highlights to the Mac menu bar. Listen to it, add it to Favorites or practice recalling it over time.
 
 ## Try the Mac beta
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.70 gives Kindle Highlights its own tab, shows how to import passages and brings quote sources, timing and active hours together.
+Version 2.71 brings display previews, voice choices, reminder timing and clipboard shortcuts to the front of Settings.
 
 ## Updates and feedback
 
