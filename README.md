@@ -10,10 +10,10 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.75 lets you check in on a step, look back on your week and rediscover the words that helped you.
+Version 2.76 lets you check what you share with support, find past changes and manage updates from About.
 
 ## Updates and feedback
 
 Use **Check for Updates** in the Mindful Heart app menu. Sparkle checks the signature before installation. New installations check every four hours. Automatic installation starts off.
 
-From **Help → Send Feedback**, write your feedback and choose **Review and send**. The app gives you a receipt after successful delivery. Usage totals are optional and never sent automatically. [Feedback privacy details](https://theoudatadynamics.github.io/mindful-heart/privacy.html#feedback).
+Open **Help → Send Feedback…** or **Settings → Privacy & feedback**. Write your message, choose **Review feedback** and check the report. Select **Send feedback** when you’re ready. The app gives you a receipt after successful delivery. Usage totals are optional and never sent automatically. [Feedback privacy details](https://theoudatadynamics.github.io/mindful-heart/privacy.html#feedback).
