@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.72 lets you keep one passage in your menu bar for the day, reflect on it privately and choose one way to put it into practice.
+Version 2.73 puts the Quick Panel controls in two rows so there’s more room to read, reflect and choose what to keep.
 
 ## Updates and feedback
 
