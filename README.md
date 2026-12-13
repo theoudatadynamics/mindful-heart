@@ -2,7 +2,7 @@
 
 **Write them on your heart.**
 
-Remember what matters, even on your busiest days. Reflect on it. Put it into practice.
+Remember what matters, even on your busiest days. Read it. Reflect on it. Keep it in your heart. Live it.
 
 Mindful Heart brings a verse, a quote or one of your own highlights to the Mac menu bar. Choose **Keep this in my heart** to stay with one passage until tomorrow. Open **Reflect** to write a private note or choose one action. **Quotes → Reflections** brings you back to your notes and progress. You can also listen, add a passage to Favorites or practice recalling it.
 
@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.73 puts the Quick Panel controls in two rows so there’s more room to read, reflect and choose what to keep.
+Version 2.74 brings a new plum icon with an ivory heart and gold-capped pencil to the Mac, puts the tagline beneath the name in the sidebar and makes new mutes temporary.
 
 ## Updates and feedback
 
