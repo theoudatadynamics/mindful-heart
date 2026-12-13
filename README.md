@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.78 keeps the book and author above the passage when you practise highlights from Apple Books or Kindle.
+Version 2.79 adds timed breaks, guided breathing and an optional Wind Down prompt that follows Sleep Focus on your Mac.
 
 ## Updates and feedback
 
