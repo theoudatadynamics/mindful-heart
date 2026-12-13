@@ -1,36 +1,325 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="256" height="256" viewBox="0 0 1254 1254" role="img" aria-labelledby="name description">
+  <title id="name">Mindful Heart</title>
+  <desc id="description">An ivory heart with two lines of writing and a plum pencil with an antique gold cap, on a matte plum tile.</desc>
+  <metadata id="artwork-reference">sha256:0bae35912629e702bff30ac16bceb82b3cbcc4a5f1412e2699790a86702c5c2d</metadata>
   <defs>
-    <linearGradient id="tile" x2="1" y2="1">
-      <stop stop-color="#8561db"/>
-      <stop offset="1" stop-color="#3d2673"/>
-    </linearGradient>
-    <linearGradient id="light" gradientUnits="userSpaceOnUse" x1=".22" y1=".12" x2=".73" y2=".88">
-      <stop stop-color="#fff8fd"/>
-      <stop offset=".42" stop-color="#fff5fc"/>
-      <stop offset="1" stop-color="#e3dae9"/>
-    </linearGradient>
-    <radialGradient id="sheen" cx=".22" cy=".16" r=".85">
-      <stop stop-color="#ffe6fa" stop-opacity=".15"/>
-      <stop offset="1" stop-color="#ffe6fa" stop-opacity="0"/>
+    <!-- All dimensions are in the same coordinate system as the Mac artwork. -->
+    <path id="tile" d="M315 76H930C1062 76 1181 197 1181 332V931C1181 1061 1055 1189 925 1189H323C195 1189 68 1063 68 931V332C68 199 189 76 315 76Z"/>
+    <path id="heart" d="M298.5 529C298.5 435 377 352.5 470 352.5C527 352.5 567 377 604 419C608 423 614 424 619 419C658 377 698 353 747 353C842 353 909 443 909 544C909 671 754 824 622 916Q605 926 587 915C466 839 298.5 671 298.5 529Z"/>
+    <clipPath id="trim-tile"><use xlink:href="#tile"/></clipPath>
+    <clipPath id="trim-heart"><use xlink:href="#heart"/></clipPath>
+    <radialGradient id="plum" cx=".07" cy="0" r="1.16">
+      <stop stop-color="#5e3452"/><stop offset=".34" stop-color="#4e2846"/>
+      <stop offset=".72" stop-color="#46213f"/><stop offset="1" stop-color="#3d1b37"/>
     </radialGradient>
-    <path id="outline" d="M.80 .61C.76 .68 .59 .82 .48 .89C.3 .78 .1 .59 .1 .36C.1 .13 .35 .11 .48 .25C.63 .10 .74 .13 .80 .24"/>
-    <path id="ink" d="M.21 .53H.33L.40 .46 .47 .62 .55 .38 .63 .53H.75"/>
-    <path id="pencil" d="M0 0L.105 -.041H.253Q.29 -.041 .29 0Q.29 .041 .253 .041H.105Z"
-          transform="translate(.795 .48) rotate(-54.43)"/>
+    <linearGradient id="rim" x1="0" y1="0" x2=".09" y2="1">
+      <stop stop-color="#bb7594"/><stop offset=".38" stop-color="#704063"/>
+      <stop offset=".73" stop-color="#47213f"/><stop offset="1" stop-color="#1f071e"/>
+    </linearGradient>
+    <linearGradient id="paper" x1=".15" y1="0" x2=".72" y2="1">
+      <stop stop-color="#f1e7dc"/><stop offset=".58" stop-color="#ede2d7"/><stop offset="1" stop-color="#e7dbce"/>
+    </linearGradient>
+    <linearGradient id="paper-edge" x1=".5" x2=".5" y1="0" y2="1">
+      <stop stop-color="#fffcf7"/><stop offset=".25" stop-color="#f8f0e7"/>
+      <stop offset=".6" stop-color="#d1c1b1"/><stop offset="1" stop-color="#94826f"/>
+    </linearGradient>
+    <linearGradient id="groove" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#210f19"/><stop offset=".15" stop-color="#38152f"/>
+      <stop offset=".53" stop-color="#48203e"/><stop offset=".87" stop-color="#49213f"/><stop offset="1" stop-color="#36112e"/>
+    </linearGradient>
+    <linearGradient id="lip" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#ad967e"/><stop offset=".09" stop-color="#674f3e"/>
+      <stop offset=".37" stop-color="#d3c0ab"/><stop offset=".79" stop-color="#fffdf9"/>
+    </linearGradient>
+    <!-- The pencil runs along its own x axis so the wood, facets and metal remain editable. -->
+    <path id="pencil" d="M3 -2L79 -34Q87 -36 96 -36H378C398 -36 409 -22 409 -1S398 35.5 378 35.5H96Q86 35.5 79 32L3 2Q0 0 3 -2Z"/>
+    <clipPath id="trim-pencil"><use xlink:href="#pencil"/></clipPath>
+    <linearGradient id="wood" gradientUnits="userSpaceOnUse" x1="0" y1="-36" x2="0" y2="36">
+      <stop stop-color="#ecc398"/><stop offset=".22" stop-color="#f7d3ac"/>
+      <stop offset=".34" stop-color="#ffdcba"/><stop offset=".57" stop-color="#dfaf85"/>
+      <stop offset=".82" stop-color="#ab7753"/><stop offset="1" stop-color="#80573e"/>
+    </linearGradient>
+    <linearGradient id="lead" gradientUnits="userSpaceOnUse" x1="0" y1="-15" x2="0" y2="15">
+      <stop stop-color="#262321"/><stop offset=".27" stop-color="#726c66"/><stop offset=".54" stop-color="#393431"/>
+      <stop offset=".82" stop-color="#242120"/><stop offset="1" stop-color="#171516"/>
+    </linearGradient>
+    <linearGradient id="lacquer" gradientUnits="userSpaceOnUse" x1="0" y1="-37" x2="0" y2="36">
+      <stop stop-color="#51293f"/><stop offset=".12" stop-color="#673351"/>
+      <stop offset=".278" stop-color="#67344f"/><stop offset=".293" stop-color="#76415f"/>
+      <stop offset=".31" stop-color="#4e2542"/><stop offset=".69" stop-color="#48203d"/>
+      <stop offset=".714" stop-color="#451e3a"/><stop offset=".729" stop-color="#32142b"/>
+      <stop offset=".93" stop-color="#32152b"/><stop offset="1" stop-color="#251022"/>
+    </linearGradient>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="0" y1="-37" x2="0" y2="36">
+      <stop stop-color="#b88e56"/><stop offset=".09" stop-color="#e1bd85"/><stop offset=".2" stop-color="#fae1ad"/>
+      <stop offset=".29" stop-color="#fff0cd"/><stop offset=".45" stop-color="#dfc18a"/>
+      <stop offset=".61" stop-color="#bf9960"/><stop offset=".8" stop-color="#95703c"/>
+      <stop offset=".935" stop-color="#6c4522"/><stop offset="1" stop-color="#4f331f"/>
+    </linearGradient>
+    <linearGradient id="cap-edge" gradientUnits="userSpaceOnUse" x1="321" x2="410" y1="0" y2="4">
+      <stop stop-color="#fff3ce" stop-opacity=".23"/><stop offset=".34" stop-color="#f2d79e" stop-opacity="0"/>
+      <stop offset=".74" stop-color="#6b3b1f" stop-opacity="0"/><stop offset="1" stop-color="#542710" stop-opacity=".48"/>
+    </linearGradient>
+    <linearGradient id="band" gradientUnits="userSpaceOnUse" x1="0" y1="-37" x2="0" y2="36">
+      <stop stop-color="#411d35"/><stop offset=".23" stop-color="#77405d"/>
+      <stop offset=".65" stop-color="#321128"/><stop offset="1" stop-color="#1c0d1a"/>
+    </linearGradient>
+    <radialGradient id="cast" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1">
+      <stop stop-color="#371e10" stop-opacity=".28"/><stop offset=".54" stop-color="#371e10" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#371e10" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect x="3.12" y="3.744" width="41.76" height="41.76" rx="9.12" fill="#211445"/>
-  <rect x="3.12" y="3.12" width="41.76" height="41.76" rx="9.12" fill="url(#tile)"/>
-  <rect x="3.12" y="3.12" width="41.76" height="41.76" rx="9.12" fill="url(#sheen)"/>
-  <rect x="3.37" y="3.37" width="41.26" height="41.26" rx="8.87"
-        fill="none" stroke="#dbc4ff" stroke-opacity=".26" stroke-width=".5"/>
-  <g transform="translate(10.08 10.08) scale(27.84)" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(.003 .006)" stroke="#bfb8c7" opacity=".46">
-      <use href="#outline" fill="none" stroke-width=".071"/>
-      <use href="#ink" fill="none" stroke-width=".053"/>
-      <use href="#pencil" stroke="none" fill="#bfb8c7"/>
+
+  <g id="matte-plum">
+    <use xlink:href="#tile" fill="url(#plum)"/>
+    <g clip-path="url(#trim-tile)" fill="none" stroke="url(#rim)">
+      <use xlink:href="#tile" stroke-width="54" opacity=".002"/>
+      <use xlink:href="#tile" stroke-width="51.75" opacity=".002"/>
+      <use xlink:href="#tile" stroke-width="49.5" opacity=".002"/>
+      <use xlink:href="#tile" stroke-width="47.25" opacity=".002"/>
+      <use xlink:href="#tile" stroke-width="45" opacity=".003"/>
+      <use xlink:href="#tile" stroke-width="43" opacity=".003"/>
+      <use xlink:href="#tile" stroke-width="41" opacity=".003"/>
+      <use xlink:href="#tile" stroke-width="39" opacity=".007"/>
+      <use xlink:href="#tile" stroke-width="37" opacity=".007"/>
+      <use xlink:href="#tile" stroke-width="35" opacity=".007"/>
+      <use xlink:href="#tile" stroke-width="33" opacity=".009"/>
+      <use xlink:href="#tile" stroke-width="31.33" opacity=".009"/>
+      <use xlink:href="#tile" stroke-width="29.67" opacity=".009"/>
+      <use xlink:href="#tile" stroke-width="28" opacity=".012"/>
+      <use xlink:href="#tile" stroke-width="26.33" opacity=".012"/>
+      <use xlink:href="#tile" stroke-width="24.67" opacity=".012"/>
+      <use xlink:href="#tile" stroke-width="23" opacity=".014"/>
+      <use xlink:href="#tile" stroke-width="21.33" opacity=".014"/>
+      <use xlink:href="#tile" stroke-width="19.67" opacity=".014"/>
+      <use xlink:href="#tile" stroke-width="18" opacity=".02"/>
+      <use xlink:href="#tile" stroke-width="16" opacity=".02"/>
+      <use xlink:href="#tile" stroke-width="14" opacity=".023"/>
+      <use xlink:href="#tile" stroke-width="12" opacity=".023"/>
+      <use xlink:href="#tile" stroke-width="10" opacity=".024"/>
+      <use xlink:href="#tile" stroke-width="8.5" opacity=".024"/>
+      <use xlink:href="#tile" stroke-width="7" opacity=".022"/>
+      <use xlink:href="#tile" stroke-width="5.5" opacity=".022"/>
+      <use xlink:href="#tile" stroke-width="4" opacity=".06"/>
+      <use xlink:href="#tile" stroke-width="1.7" opacity=".189"/>
     </g>
-    <use href="#outline" fill="none" stroke="url(#light)" stroke-width=".071"/>
-    <use href="#ink" fill="none" stroke="url(#light)" stroke-width=".053"/>
-    <use href="#pencil" fill="url(#light)"/>
+  </g>
+
+  <g id="ivory-bookplate">
+    <g opacity=".78" transform="translate(0 11)" fill="#150112" stroke="#150112">
+      <use xlink:href="#heart" stroke-width="86" opacity=".001"/>
+      <use xlink:href="#heart" stroke-width="83.71" opacity=".001"/>
+      <use xlink:href="#heart" stroke-width="81.43" opacity=".001"/>
+      <use xlink:href="#heart" stroke-width="79.14" opacity=".001"/>
+      <use xlink:href="#heart" stroke-width="76.86" opacity=".001"/>
+      <use xlink:href="#heart" stroke-width="74.57" opacity=".001"/>
+      <use xlink:href="#heart" stroke-width="72.29" opacity=".001"/>
+      <use xlink:href="#heart" stroke-width="70" opacity=".002"/>
+      <use xlink:href="#heart" stroke-width="67.8" opacity=".002"/>
+      <use xlink:href="#heart" stroke-width="65.6" opacity=".002"/>
+      <use xlink:href="#heart" stroke-width="63.4" opacity=".002"/>
+      <use xlink:href="#heart" stroke-width="61.2" opacity=".002"/>
+      <use xlink:href="#heart" stroke-width="59" opacity=".005"/>
+      <use xlink:href="#heart" stroke-width="56.75" opacity=".005"/>
+      <use xlink:href="#heart" stroke-width="54.5" opacity=".005"/>
+      <use xlink:href="#heart" stroke-width="52.25" opacity=".005"/>
+      <use xlink:href="#heart" stroke-width="50" opacity=".008"/>
+      <use xlink:href="#heart" stroke-width="47.67" opacity=".008"/>
+      <use xlink:href="#heart" stroke-width="45.33" opacity=".008"/>
+      <use xlink:href="#heart" stroke-width="43" opacity=".01"/>
+      <use xlink:href="#heart" stroke-width="41" opacity=".01"/>
+      <use xlink:href="#heart" stroke-width="39" opacity=".01"/>
+      <use xlink:href="#heart" stroke-width="37" opacity=".011"/>
+      <use xlink:href="#heart" stroke-width="35.33" opacity=".011"/>
+      <use xlink:href="#heart" stroke-width="33.67" opacity=".011"/>
+      <use xlink:href="#heart" stroke-width="32" opacity=".012"/>
+      <use xlink:href="#heart" stroke-width="30.33" opacity=".012"/>
+      <use xlink:href="#heart" stroke-width="28.67" opacity=".012"/>
+      <use xlink:href="#heart" stroke-width="27" opacity=".013"/>
+      <use xlink:href="#heart" stroke-width="25.33" opacity=".013"/>
+      <use xlink:href="#heart" stroke-width="23.67" opacity=".013"/>
+      <use xlink:href="#heart" stroke-width="22" opacity=".019"/>
+      <use xlink:href="#heart" stroke-width="20" opacity=".019"/>
+      <use xlink:href="#heart" stroke-width="18" opacity=".02"/>
+      <use xlink:href="#heart" stroke-width="16" opacity=".02"/>
+      <use xlink:href="#heart" stroke-width="14" opacity=".023"/>
+      <use xlink:href="#heart" stroke-width="12.5" opacity=".023"/>
+      <use xlink:href="#heart" stroke-width="11" opacity=".027"/>
+      <use xlink:href="#heart" stroke-width="9.5" opacity=".027"/>
+      <use xlink:href="#heart" stroke-width="8" opacity=".027"/>
+      <use xlink:href="#heart" stroke-width="6.5" opacity=".027"/>
+      <use xlink:href="#heart" stroke-width="5" opacity=".032"/>
+      <use xlink:href="#heart" stroke-width="3.5" opacity=".032"/>
+      <use xlink:href="#heart" stroke-width="2" opacity=".053"/>
+    </g>
+    <g opacity=".76" fill="#140615" stroke="#140615" transform="translate(0 1.6)">
+      <use xlink:href="#heart" stroke-width="20" opacity=".01"/>
+      <use xlink:href="#heart" stroke-width="18.75" opacity=".01"/>
+      <use xlink:href="#heart" stroke-width="17.5" opacity=".01"/>
+      <use xlink:href="#heart" stroke-width="16.25" opacity=".01"/>
+      <use xlink:href="#heart" stroke-width="15" opacity=".013"/>
+      <use xlink:href="#heart" stroke-width="13.67" opacity=".013"/>
+      <use xlink:href="#heart" stroke-width="12.33" opacity=".013"/>
+      <use xlink:href="#heart" stroke-width="11" opacity=".029"/>
+      <use xlink:href="#heart" stroke-width="9.5" opacity=".029"/>
+      <use xlink:href="#heart" stroke-width="8" opacity=".053"/>
+      <use xlink:href="#heart" stroke-width="7" opacity=".053"/>
+      <use xlink:href="#heart" stroke-width="6" opacity=".068"/>
+      <use xlink:href="#heart" stroke-width="5" opacity=".068"/>
+      <use xlink:href="#heart" stroke-width="4" opacity=".089"/>
+      <use xlink:href="#heart" stroke-width="3" opacity=".089"/>
+      <use xlink:href="#heart" stroke-width="2" opacity=".197"/>
+    </g>
+    <use xlink:href="#heart" fill="url(#paper)"/>
+    <g clip-path="url(#trim-heart)" fill="none" stroke="url(#paper-edge)">
+      <use xlink:href="#heart" stroke-width="46" opacity=".004"/>
+      <use xlink:href="#heart" stroke-width="44.5" opacity=".004"/>
+      <use xlink:href="#heart" stroke-width="43" opacity=".004"/>
+      <use xlink:href="#heart" stroke-width="41.5" opacity=".004"/>
+      <use xlink:href="#heart" stroke-width="40" opacity=".006"/>
+      <use xlink:href="#heart" stroke-width="38.75" opacity=".006"/>
+      <use xlink:href="#heart" stroke-width="37.5" opacity=".006"/>
+      <use xlink:href="#heart" stroke-width="36.25" opacity=".006"/>
+      <use xlink:href="#heart" stroke-width="35" opacity=".013"/>
+      <use xlink:href="#heart" stroke-width="33.67" opacity=".013"/>
+      <use xlink:href="#heart" stroke-width="32.33" opacity=".013"/>
+      <use xlink:href="#heart" stroke-width="31" opacity=".017"/>
+      <use xlink:href="#heart" stroke-width="29.67" opacity=".017"/>
+      <use xlink:href="#heart" stroke-width="28.33" opacity=".017"/>
+      <use xlink:href="#heart" stroke-width="27" opacity=".037"/>
+      <use xlink:href="#heart" stroke-width="25.5" opacity=".037"/>
+      <use xlink:href="#heart" stroke-width="24" opacity=".048"/>
+      <use xlink:href="#heart" stroke-width="22.5" opacity=".048"/>
+      <use xlink:href="#heart" stroke-width="21" opacity=".066"/>
+      <use xlink:href="#heart" stroke-width="19.5" opacity=".066"/>
+      <use xlink:href="#heart" stroke-width="18" opacity=".065"/>
+      <use xlink:href="#heart" stroke-width="16.5" opacity=".065"/>
+      <use xlink:href="#heart" stroke-width="15" opacity=".073"/>
+      <use xlink:href="#heart" stroke-width="13.5" opacity=".073"/>
+      <use xlink:href="#heart" stroke-width="12" opacity=".094"/>
+      <use xlink:href="#heart" stroke-width="10.5" opacity=".094"/>
+      <use xlink:href="#heart" stroke-width="9" opacity=".094"/>
+      <use xlink:href="#heart" stroke-width="8" opacity=".094"/>
+      <use xlink:href="#heart" stroke-width="7" opacity=".094"/>
+      <use xlink:href="#heart" stroke-width="6" opacity=".094"/>
+      <use xlink:href="#heart" stroke-width="5" opacity=".1"/>
+      <use xlink:href="#heart" stroke-width="4" opacity=".1"/>
+      <use xlink:href="#heart" stroke-width="3" opacity=".23"/>
+      <use xlink:href="#heart" stroke-width="1.8" opacity=".35"/>
+    </g>
+    <g id="writing">
+      <g fill="url(#lip)" opacity=".92" stroke="url(#lip)" stroke-width=".7">
+        <rect x="420" y="530.5" width="248" height="47.5" rx="23"/>
+        <rect x="420" y="640.5" width="187" height="46.5" rx="23"/>
+      </g>
+      <g fill="url(#groove)">
+        <rect x="421.5" y="533.4" width="245" height="41" rx="20.5"/>
+        <rect x="421.5" y="643.5" width="183.5" height="40.5" rx="20.25"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="plum-pencil" transform="translate(638 700) rotate(-45)">
+    <circle r="1" transform="translate(189 29) scale(203 50)" fill="url(#cast)"/>
+    <circle r="1" transform="translate(44 20) scale(63 31)" fill="url(#cast)"/>
+    <g transform="translate(-2 4)" fill="#271203" stroke="#271203" stroke-linejoin="round">
+      <use xlink:href="#pencil" stroke-width="84" opacity="0"/>
+      <use xlink:href="#pencil" stroke-width="82.75" opacity="0"/>
+      <use xlink:href="#pencil" stroke-width="81.5" opacity="0"/>
+      <use xlink:href="#pencil" stroke-width="80.25" opacity="0"/>
+      <use xlink:href="#pencil" stroke-width="79" opacity="0"/>
+      <use xlink:href="#pencil" stroke-width="77.75" opacity="0"/>
+      <use xlink:href="#pencil" stroke-width="76.5" opacity="0"/>
+      <use xlink:href="#pencil" stroke-width="75.25" opacity="0"/>
+      <use xlink:href="#pencil" stroke-width="74" opacity="0"/>
+      <use xlink:href="#pencil" stroke-width="72.75" opacity="0"/>
+      <use xlink:href="#pencil" stroke-width="71.5" opacity="0"/>
+      <use xlink:href="#pencil" stroke-width="70.25" opacity="0"/>
+      <use xlink:href="#pencil" stroke-width="69" opacity=".001"/>
+      <use xlink:href="#pencil" stroke-width="67.73" opacity=".001"/>
+      <use xlink:href="#pencil" stroke-width="66.45" opacity=".001"/>
+      <use xlink:href="#pencil" stroke-width="65.18" opacity=".001"/>
+      <use xlink:href="#pencil" stroke-width="63.91" opacity=".001"/>
+      <use xlink:href="#pencil" stroke-width="62.64" opacity=".001"/>
+      <use xlink:href="#pencil" stroke-width="61.36" opacity=".001"/>
+      <use xlink:href="#pencil" stroke-width="60.09" opacity=".001"/>
+      <use xlink:href="#pencil" stroke-width="58.82" opacity=".001"/>
+      <use xlink:href="#pencil" stroke-width="57.55" opacity=".001"/>
+      <use xlink:href="#pencil" stroke-width="56.27" opacity=".001"/>
+      <use xlink:href="#pencil" stroke-width="55" opacity=".002"/>
+      <use xlink:href="#pencil" stroke-width="53.71" opacity=".002"/>
+      <use xlink:href="#pencil" stroke-width="52.43" opacity=".002"/>
+      <use xlink:href="#pencil" stroke-width="51.14" opacity=".002"/>
+      <use xlink:href="#pencil" stroke-width="49.86" opacity=".002"/>
+      <use xlink:href="#pencil" stroke-width="48.57" opacity=".002"/>
+      <use xlink:href="#pencil" stroke-width="47.29" opacity=".002"/>
+      <use xlink:href="#pencil" stroke-width="46" opacity=".003"/>
+      <use xlink:href="#pencil" stroke-width="44.83" opacity=".003"/>
+      <use xlink:href="#pencil" stroke-width="43.67" opacity=".003"/>
+      <use xlink:href="#pencil" stroke-width="42.5" opacity=".003"/>
+      <use xlink:href="#pencil" stroke-width="41.33" opacity=".003"/>
+      <use xlink:href="#pencil" stroke-width="40.17" opacity=".003"/>
+      <use xlink:href="#pencil" stroke-width="39" opacity=".004"/>
+      <use xlink:href="#pencil" stroke-width="37.8" opacity=".004"/>
+      <use xlink:href="#pencil" stroke-width="36.6" opacity=".004"/>
+      <use xlink:href="#pencil" stroke-width="35.4" opacity=".004"/>
+      <use xlink:href="#pencil" stroke-width="34.2" opacity=".004"/>
+      <use xlink:href="#pencil" stroke-width="33" opacity=".006"/>
+      <use xlink:href="#pencil" stroke-width="31.75" opacity=".006"/>
+      <use xlink:href="#pencil" stroke-width="30.5" opacity=".006"/>
+      <use xlink:href="#pencil" stroke-width="29.25" opacity=".006"/>
+      <use xlink:href="#pencil" stroke-width="28" opacity=".009"/>
+      <use xlink:href="#pencil" stroke-width="26.67" opacity=".009"/>
+      <use xlink:href="#pencil" stroke-width="25.33" opacity=".009"/>
+      <use xlink:href="#pencil" stroke-width="24" opacity=".01"/>
+      <use xlink:href="#pencil" stroke-width="22.67" opacity=".01"/>
+      <use xlink:href="#pencil" stroke-width="21.33" opacity=".01"/>
+      <use xlink:href="#pencil" stroke-width="20" opacity=".01"/>
+      <use xlink:href="#pencil" stroke-width="18.67" opacity=".01"/>
+      <use xlink:href="#pencil" stroke-width="17.33" opacity=".01"/>
+      <use xlink:href="#pencil" stroke-width="16" opacity=".01"/>
+      <use xlink:href="#pencil" stroke-width="15" opacity=".01"/>
+      <use xlink:href="#pencil" stroke-width="14" opacity=".01"/>
+      <use xlink:href="#pencil" stroke-width="13" opacity=".013"/>
+      <use xlink:href="#pencil" stroke-width="12" opacity=".013"/>
+      <use xlink:href="#pencil" stroke-width="11" opacity=".013"/>
+      <use xlink:href="#pencil" stroke-width="10" opacity=".021"/>
+      <use xlink:href="#pencil" stroke-width="9" opacity=".021"/>
+      <use xlink:href="#pencil" stroke-width="8" opacity=".021"/>
+      <use xlink:href="#pencil" stroke-width="7" opacity=".021"/>
+      <use xlink:href="#pencil" stroke-width="6" opacity=".021"/>
+      <use xlink:href="#pencil" stroke-width="5" opacity=".021"/>
+      <use xlink:href="#pencil" stroke-width="4" opacity=".019"/>
+      <use xlink:href="#pencil" stroke-width="3" opacity=".019"/>
+      <use xlink:href="#pencil" stroke-width="2" opacity=".032"/>
+    </g>
+    <g transform="translate(-.7 1.6)" fill="#2b150d" stroke="#2b150d" stroke-linejoin="round">
+      <use xlink:href="#pencil" stroke-width="13" opacity=".037"/>
+      <use xlink:href="#pencil" stroke-width="11.5" opacity=".037"/>
+      <use xlink:href="#pencil" stroke-width="10" opacity=".043"/>
+      <use xlink:href="#pencil" stroke-width="8.5" opacity=".043"/>
+      <use xlink:href="#pencil" stroke-width="7" opacity=".05"/>
+      <use xlink:href="#pencil" stroke-width="6" opacity=".05"/>
+      <use xlink:href="#pencil" stroke-width="5" opacity=".072"/>
+      <use xlink:href="#pencil" stroke-width="4" opacity=".072"/>
+      <use xlink:href="#pencil" stroke-width="3" opacity=".162"/>
+      <use xlink:href="#pencil" stroke-width="1.5" opacity=".186"/>
+    </g>
+    <g clip-path="url(#trim-pencil)">
+      <path id="cedar" fill="url(#wood)" d="M0 -36H93V36H0Z"/>
+      <g fill="none" stroke-linecap="round" stroke-width=".8">
+        <path stroke="#fff1d2" opacity=".31" d="M41 -10L74 -24M53 -8L84 -19M45 -5L56 -9M48 1L75 -2M54 5L78 6M66 13L77 14M67 21L82 26"/>
+        <path stroke="#8b522f" opacity=".23" d="M55 -16L84 -29M47 -6L65 -11M50 -1L70 -4M62 9L81 10M46 12L58 14M56 16L72 20"/>
+      </g>
+      <path id="graphite" fill="url(#lead)" d="M0 -17L31 -16Q35 -2 32 16H0Z"/>
+      <path id="barrel" fill="url(#lacquer)" d="M80 -37Q78 -25 81 -15Q79 0 81 15Q78 29 80 36H365V-37Z"/>
+      <g id="antique-gold-cap">
+        <path fill="url(#gold)" d="M321 -37C336 -30 335 29 321 36H414V-37Z"/>
+        <path fill="url(#cap-edge)" d="M321 -37C336 -30 335 29 321 36H414V-37Z"/>
+        <path fill="url(#band)" d="M344 -37C358 -29 357 29 344 36H351C364 29 365 -29 351 -37Z"/>
+        <path stroke="#ffdda1" stroke-width=".95" opacity=".48" fill="none" d="M352 -36C365 -28 365 27 352 35"/>
+      </g>
+    </g>
   </g>
 </svg>
