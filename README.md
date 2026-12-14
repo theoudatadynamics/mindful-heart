@@ -4,13 +4,13 @@
 
 Remember what matters, even on your busiest days. Read it. Reflect on it. Keep it in your heart. Live it.
 
-Mindful Heart brings a verse, a quote or one of your own highlights to the Mac menu bar. Choose **Keep this in my heart** to stay with one passage until tomorrow. Open **Reflect** to write a private note or choose one action. **Quotes → Reflections** brings you back to your week. Write what happened, choose what to carry forward or open **Rediscover** to revisit an earlier thought. You can also listen, add a passage to Favorites or practice recalling it.
+Mindful Heart brings a verse, a quote or one of your own highlights to the Mac menu bar. Choose **Keep this in my heart** to stay with one passage. You can change the end time, read quietly or open **Reflect** to write. **Quotes → Reflections** brings you back to your week. Write what happened, choose what to carry forward or open **Rediscover** to revisit an earlier thought. You can also listen, add a passage to Favorites or practice recalling it.
 
 ## Try the Mac beta
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.79 adds timed breaks, guided breathing and an optional Wind Down prompt that follows Sleep Focus on your Mac.
+Version 2.80 lets you choose how long to keep a passage and shows one Wellness check-in at a time.
 
 ## Updates and feedback
 
