@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.80 lets you choose how long to keep a passage and shows one Wellness check-in at a time.
+Version 2.81 adds guided posture rounds and spoken word highlighting in the Quick Panel and on quote overlays.
 
 ## Updates and feedback
 
