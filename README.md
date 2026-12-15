@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.85 fixes a crash that could close Mindful Heart at midnight.
+Version 2.86 fixes a crash that could occur at launch while fitting the quote in your menu bar.
 
 ## Updates and feedback
 
