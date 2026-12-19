@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.93.1 keeps Bible cards separate from personal quotes, expands Scripture to 1,400 references and adds a searchable collection of book excerpts.
+Version 2.94.0 adds four speech speeds and a Salvation topic with 16 verses in English, Telugu and Hindi.
 
 ## Updates and feedback
 
