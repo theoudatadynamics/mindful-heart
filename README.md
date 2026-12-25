@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.95.0 lets you hear a quote during setup, follow daily Wellness goals and choose which screens go dark during a break.
+Version 2.95.1 adds Wellness to the welcome tour and lets macOS choose the menu bar contrast.
 
 ## Updates and feedback
 
