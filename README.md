@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.96.1 makes quotes and Bible verses easier to read in the Quick Panel with pure black text in light mode.
+Version 2.97.0 lets you adjust speech from 0.5× to 2× in 0.05× steps. Try Malini, Jahnavi, Satvik and Siddhant in Sound & speech. Each optional download reads all 1,416 built-in Telugu Bible verses offline.
 
 ## Updates and feedback
 
