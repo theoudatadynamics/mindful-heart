@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.98.0 lets you read the chapter around a Bible verse offline in English, Telugu or Hindi. Open Read chapter from a verse to see the surrounding passage without changing your rotation.
+Version 2.99.0 adds optional complete Bibles in English, Telugu and Hindi. Open Quotes → Bible → Read Bible. On Apple silicon, listen offline with Mindful Heart voices, music and a highlight that follows the reading.
 
 ## Updates and feedback
 
