@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.97.1 simplifies Telugu voice choices and keeps nearby quote sharing current. Choose Malini, Jahnavi, Satvik or Siddhant in Sound & speech. Each optional download reads all 1,416 built-in Telugu Bible verses offline.
+Version 2.98.0 lets you read the chapter around a Bible verse offline in English, Telugu or Hindi. Open Read chapter from a verse to see the surrounding passage without changing your rotation.
 
 ## Updates and feedback
 
