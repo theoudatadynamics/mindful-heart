@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.96.0 introduces a new welcome, a guided example of keeping a quote and a preview of Wellness breaks on your displays.
+Version 2.96.1 makes quotes and Bible verses easier to read in the Quick Panel with pure black text in light mode.
 
 ## Updates and feedback
 

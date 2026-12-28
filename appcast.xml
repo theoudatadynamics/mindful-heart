@@ -3,12 +3,12 @@
     <channel>
         <title>Mindful Heart</title>
         <item>
-            <title>2.96.0</title>
-            <pubDate>Sun, 27 Dec 2026 14:29:37 +0530</pubDate>
-            <sparkle:version>187</sparkle:version>
-            <sparkle:shortVersionString>2.96.0</sparkle:shortVersionString>
+            <title>2.96.1</title>
+            <pubDate>Mon, 28 Dec 2026 13:31:35 +0530</pubDate>
+            <sparkle:version>188</sparkle:version>
+            <sparkle:shortVersionString>2.96.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.5</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/theoudatadynamics/mindful-heart/releases/download/v2.96.0-beta.187/Mindful-Heart-2.96.0-universal-update.zip" length="33890015" type="application/octet-stream" sparkle:edSignature="WqQqHFlzJ3tINJCAPR3KEmmqTrtpHu1OTm4IeNMj3g+jfCej/hSck7gD/TB/vMnhVF6mNaNVvUJ462agllTQCQ=="/>
+            <enclosure url="https://github.com/theoudatadynamics/mindful-heart/releases/download/v2.96.1-beta.188/Mindful-Heart-2.96.1-universal-update.zip" length="33890566" type="application/octet-stream" sparkle:edSignature="cV7nFBYLSfhCSuS/uDk3cDPTbuMkkTP23cg1vbCcx05CZgvYATbIiEvXY7oANSbuOmXT5DYs+rLuzYDZu2dcDw=="/>
         </item>
     </channel>
 </rss>
