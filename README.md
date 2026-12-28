@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.0 adds optional complete Bibles in English, Telugu and Hindi. Open Quotes → Bible → Read Bible. On Apple silicon, listen offline with Mindful Heart voices, music and a highlight that follows the reading.
+Version 2.99.1 centers the quote and puts Read chapter beside Listen. Open Quotes → Bible → Read Bible to browse, listen and resume at your first unfinished verse. Choose a listening plan from seven days to two months.
 
 ## Updates and feedback
 
