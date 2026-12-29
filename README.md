@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.5 adds Topics to the Bible reader. Choose Love, Anger or any of the 21 topics to see the verses. Use Listen all to start at the beginning, or select a verse and hear the rest in order.
+Version 2.99.6 puts Reading Room in the Mac sidebar, just below Quotes. Browse books, topics and listening plans. Use the same topic grid or list in Reading Room and Memorize. The sidebar entry is optional in Settings → General.
 
 ## Updates and feedback
 
