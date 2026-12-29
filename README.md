@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.4 keeps the Bible reader steady as it follows the spoken line and softens the joins between verses. Use Follow to switch automatic scrolling on or off while keeping word highlighting.
+Version 2.99.5 adds Topics to the Bible reader. Choose Love, Anger or any of the 21 topics to see the verses. Use Listen all to start at the beginning, or select a verse and hear the rest in order.
 
 ## Updates and feedback
 
