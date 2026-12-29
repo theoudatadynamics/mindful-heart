@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.7 adds quick book and chapter navigation in Reading Room. Search for a passage, click a verse to hear it, or use the play button beside its number.
+Version 2.99.8 shows completed chapters in green in Reading Room. Jump between the Old and New Testaments and see book numbers and chapter counts at a glance.
 
 ## Updates and feedback
 
