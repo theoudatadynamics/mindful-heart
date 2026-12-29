@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.3 adds Show in Notch to the Quick Panel. Keep a passage for 4 or 8 hours and revisit it with a quiet hourly question. Turn off Hourly reminders for that passage in its duration menu.
+Version 2.99.4 keeps the Bible reader steady as it follows the spoken line and softens the joins between verses. Use Follow to switch automatic scrolling on or off while keeping word highlighting.
 
 ## Updates and feedback
 
