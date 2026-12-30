@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.13 brings a new layout to Reading Room. Jump between books and chapters from the sidebar and find the controls you need under Listen and Read.
+Version 2.99.14 leaves ten minutes between automatic quotes and Wellness alerts. You can still listen or start a break anytime.
 
 ## Updates and feedback
 
