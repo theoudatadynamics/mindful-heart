@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.12 shows your speaking pace as you read aloud. Choose Read in Reading Room, then use Speaking stats to review recent sessions on this device.
+Version 2.99.13 brings a new layout to Reading Room. Jump between books and chapters from the sidebar and find the controls you need under Listen and Read.
 
 ## Updates and feedback
 
