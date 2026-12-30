@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.10 fixes a crash when answering the speech recognition permission prompt in Reading Room. Click or right-click any verse to listen from there or add it to Bible topics.
+Version 2.99.11 brings My plans to Reading Room. See reading and listening progress together, resume at your saved verse or choose one chapter to finish early.
 
 ## Updates and feedback
 
