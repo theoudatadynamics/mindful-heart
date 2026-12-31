@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.18 lets you keep multiple reading and listening plans, compare daily commitments and see which verses already belong to a topic.
+Version 2.99.19 adds a bookshelf for choosing your reading or listening plan. Open any day to see the estimated time beside each book or letter.
 
 ## Updates and feedback
 
