@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.20 opens Plans to In progress when you have saved plans. Resume at your saved verse or browse any day, book or chapter. The bookshelf is under New plan.
+Version 2.99.21 checks off a completed listen at the last audio clip. In Reading Room → Plans, open In progress to resume or choose any day, book or chapter.
 
 ## Updates and feedback
 
