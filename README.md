@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.27 keeps chapter and day progress in view. Move between chapters or drag to a verse while you listen in Reading Room.
+Version 2.99.28 adds daily goals and progress rings to Plans. Choose a book or verse from the illustrated day panel while the player stays below the page.
 
 ## Updates and feedback
 
