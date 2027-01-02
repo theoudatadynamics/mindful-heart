@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.25 fixes Show in Notch when the Mac app is hidden. From Quote → •••, show the current or previous passage, or rotate your chosen topics for a few hours.
+Version 2.99.26 adds Highlights to Reading Room. Save a whole verse or a phrase, listen by book, and explore 100 verses about worship and the greatness of God.
 
 ## Updates and feedback
 
