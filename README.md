@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.29 keeps the spoken line near the top of Reading Room, improves the Bible topic picker and restores seafoam on the Mac menu bar.
+Version 2.99.30 makes room for your plan beside the verses, announces new books during English and Hindi playback and refines Bible topics.
 
 ## Updates and feedback
 
