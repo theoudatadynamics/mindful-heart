@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.23 keeps Pause, Resume and Exit in place in Full Screen. Tap the time to see estimates below the passage. Choose the speed to change the voice, music or text.
+Version 2.99.24 adds Rotate by topic to the Mac menu bar. Open Quote → ••• → Rotate by topic, choose your Bible topics and start a timer. Your usual mix returns automatically.
 
 ## Updates and feedback
 
