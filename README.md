@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.24 adds Rotate by topic to the Mac menu bar. Open Quote → ••• → Rotate by topic, choose your Bible topics and start a timer. Your usual mix returns automatically.
+Version 2.99.25 fixes Show in Notch when the Mac app is hidden. From Quote → •••, show the current or previous passage, or rotate your chosen topics for a few hours.
 
 ## Updates and feedback
 
