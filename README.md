@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.22 keeps your plan and assigned chapters in view. In Reading Room → Plans → In progress, choose a day or resume. Tap the timer in Full Screen to check the time left.
+Version 2.99.23 keeps Pause, Resume and Exit in place in Full Screen. Tap the time to see estimates below the passage. Choose the speed to change the voice, music or text.
 
 ## Updates and feedback
 
