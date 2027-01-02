@@ -10,7 +10,7 @@ Mindful Heart brings a verse, a quote or one of your own highlights to the Mac m
 
 [Download and installation guide](https://theoudatadynamics.github.io/mindful-heart/beta.html) · [All releases](https://github.com/theoudatadynamics/mindful-heart/releases)
 
-Version 2.99.26 adds Highlights to Reading Room. Save a whole verse or a phrase, listen by book, and explore 100 verses about worship and the greatness of God.
+Version 2.99.27 keeps chapter and day progress in view. Move between chapters or drag to a verse while you listen in Reading Room.
 
 ## Updates and feedback
 
